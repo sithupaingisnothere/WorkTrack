@@ -1,0 +1,5 @@
+{
+  "name": "WorkTrack - Hours Calculator",
+  "description": "A clean, efficient tool to calculate daily and weekly working hours with overtime tracking and AI-powered schedule analysis.",
+  "requestFramePermissions": []
+}
